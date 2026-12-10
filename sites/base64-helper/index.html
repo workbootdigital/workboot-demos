@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Base64 helper</title>
+<style>body{font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px}input{width:100%;padding:8px;font-size:16px}button{padding:10px 18px;font-size:16px;margin-top:10px}pre{background:#f2f2f2;padding:12px;word-break:break-all;white-space:pre-wrap}</style>
+</head>
+<body>
+<h1>Base64 helper</h1>
+<p>This page runs entirely in your browser. Nothing you type leaves this page.</p>
+<input id="k" type="text" placeholder="Paste key here" autocomplete="off">
+<br>
+<button onclick="document.getElementById('o').textContent='Basic '+btoa(document.getElementById('k').value+':')">Compute</button>
+<pre id="o"></pre>
+</body>
+</html>
