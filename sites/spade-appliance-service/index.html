@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>Appliance Repair in Wichita, KS | Spade Appliance Service - 4.4 Stars</title>
 <meta name="description" content="Spade Appliance Service — refrigerator, freezer, washer, dryer and range repair in Wichita. 4.4 stars from 12 Google reviews. Serving Wichita since 1969. Call (316) 267-8202.">
 <link rel="canonical" href="https://workboot-sites.pages.dev/spade-appliance-service/">
@@ -29,13 +30,14 @@
 }
 </script>
 <style>
-  :root { --primary: #334155; --accent: #2563EB; --accent-text: #FFFFFF; }
+  :root { color-scheme: light; --primary: #334155; --accent: #2563EB; --accent-text: #FFFFFF; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1f2937; line-height: 1.6; }
+  html { background: #fff; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1f2937; line-height: 1.6; background: #fff; }
   a { color: inherit; }
   /* Hero — full-bleed dark brand color */
   .hero { background: var(--primary); color: #fff; padding: 56px 20px 64px; text-align: center; }
-  .stars { font-size: 1.1rem; letter-spacing: .1em; color: #fbbf24; font-weight: 700; }
+  .stars { font-size: 1.1rem; letter-spacing: .1em; color: #fde68a; font-weight: 700; }
   .stars span { color: #fff; font-weight: 600; }
   .hero h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.15; font-weight: 800; margin: 14px 0 8px; }
   .hero .biz { font-size: 1.25rem; font-weight: 700; opacity: .95; }
@@ -50,24 +52,26 @@
   h2 { font-size: 1.7rem; line-height: 1.2; margin-bottom: 18px; color: var(--primary); }
   /* Services — numbered card grid, never a plain list */
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
-  .card { border: 2px solid var(--accent); border-radius: 12px; padding: 18px; background: #fff; }
-  .card .num { font-weight: 800; color: var(--accent); font-size: .85rem; letter-spacing: .08em; }
+  .card { border: 2px solid var(--primary); border-radius: 12px; padding: 18px; background: #fff; }
+  .card .num { font-weight: 800; color: var(--primary); font-size: .85rem; letter-spacing: .08em; }
   .card h3 { font-size: 1.1rem; margin-top: 4px; }
   /* Reviews */
   .reviews-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
   .big-rating { font-size: 3rem; font-weight: 800; color: var(--primary); line-height: 1; }
-  .big-stars { font-size: 1.6rem; color: #f59e0b; letter-spacing: .1em; }
-  .quote { border-left: 4px solid var(--accent); background: #f9fafb; border-radius: 0 10px 10px 0; padding: 14px 16px; margin-top: 12px; font-style: italic; }
+  .big-stars { font-size: 1.6rem; color: #b45309; letter-spacing: .1em; }
+  .quote { border-left: 4px solid var(--primary); background: #f9fafb; border-radius: 0 10px 10px 0; padding: 14px 16px; margin-top: 12px; font-style: italic; }
   .quote footer { font-style: normal; font-weight: 700; margin-top: 6px; font-size: .9rem; }
   /* Why us */
   .why li { list-style: none; padding: 6px 0 6px 30px; position: relative; }
-  .why li::before { content: "\2713"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
+  .why li::before { content: "\2713"; position: absolute; left: 0; color: var(--primary); font-weight: 800; }
   /* FAQ */
   details { border: 1px solid #d1d5db; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
   summary { font-weight: 700; cursor: pointer; }
   details p { margin-top: 8px; }
   /* Map */
   .map iframe { width: 100%; height: 320px; border: 0; border-radius: 12px; }
+  .map p { margin-top: 12px; }
+  .map .directions { display: inline-block; margin-top: 10px; font-weight: 800; color: var(--primary); }
   /* Demo form */
   .form { background: #f9fafb; border: 2px dashed #9ca3af; border-radius: 12px; padding: 22px; }
   .form label { display: block; font-weight: 700; margin: 12px 0 4px; }
@@ -131,6 +135,8 @@
   <h2>Find Us</h2>
   <iframe title="Map — Spade Appliance Service" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
     src="https://www.google.com/maps?q=1029+N+Wichita+St+Ste+17%2C+Wichita%2C+KS+67203&amp;output=embed"></iframe>
+  <p>1029 N Wichita St Ste 17, Wichita, KS 67203</p>
+  <a class="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=1029+N+Wichita+St+Ste+17%2C+Wichita%2C+KS+67203" target="_blank" rel="noopener">Get Directions &rarr;</a>
 </section>
 
 <section id="service-request">
